@@ -12,6 +12,7 @@ A structured learning repository focused on modern JavaScript (ES6+) fundamental
 ## Technologies
 
 - JavaScript (ES6+)
+- TypeScript
 - Node.js
 - Cursor IDE
 - Git & GitHub
@@ -23,6 +24,11 @@ A structured learning repository focused on modern JavaScript (ES6+) fundamental
 - [x] Day 3 - Functions and Arrow Functions
 - [x] Day 4 - Spread, Rest and Destructuring
 - [x] Day 5 - Review and Coding Challenges
+- [x] Day 6 - Callbacks and Promises
+- [x] Day 7 - Working with Promises
+- [x] Day 8 - async and await
+- [x] Day 9 - TypeScript Basic Types
+- [x] Day 10 - Async TypeScript Practice
 
 ## Day 1 - JavaScript Fundamentals
 
@@ -80,6 +86,40 @@ A structured learning repository focused on modern JavaScript (ES6+) fundamental
 - Add a `canVote` property to person objects
 - Calculator with `switch` and division by zero
 
+## Day 6 - Callbacks and Promises
+
+- Synchronous and asynchronous execution
+- Callbacks
+- Callback hell
+- Promise states: pending, fulfilled, rejected
+
+## Day 7 - Working with Promises
+
+- `new Promise`, `resolve`, and `reject`
+- `.then()`
+- `.catch()`
+- `.finally()`
+
+## Day 8 - async and await
+
+- `async` functions
+- `await`
+- `try...catch`
+- Refactoring a Promise chain to `async/await`
+
+## Day 9 - TypeScript Basic Types
+
+- `number`, `string`, and `boolean`
+- `number[]` and `Array<string>`
+- Object type literals
+- `any` and `void`
+
+## Day 10 - Async TypeScript Practice
+
+- `User` interface and `Promise<User[]>`
+- `async/await` with `try...catch`
+- Typed Promise chain that uppercases a string
+
 ## Project Structure
 
 ```text
@@ -107,6 +147,27 @@ javascript-development/
 │   ├── array-manipulation.js
 │   ├── object-transformation.js
 │   └── calculator.js
+├── 06-callbacks-promises/
+│   ├── sync-vs-async.js
+│   ├── callbacks.js
+│   ├── callback-hell.js
+│   └── promises-intro.js
+├── 07-working-with-promises/
+│   ├── create-promise.js
+│   └── then-catch-finally.js
+├── 08-async-await/
+│   ├── async-await.js
+│   ├── try-catch.js
+│   └── promise-to-async.js
+├── 09-typescript-basics/
+│   ├── basic-types.ts
+│   ├── arrays-objects.ts
+│   └── any-void.ts
+├── 10-async-typescript-practice/
+│   ├── fetch-users.ts
+│   └── promise-chain.ts
+├── package.json
+├── tsconfig.json
 └── README.md
 ```
 
@@ -137,6 +198,30 @@ node 05-review-challenges/review.js
 node 05-review-challenges/array-manipulation.js
 node 05-review-challenges/object-transformation.js
 node 05-review-challenges/calculator.js
+
+node 06-callbacks-promises/sync-vs-async.js
+node 06-callbacks-promises/callbacks.js
+node 06-callbacks-promises/callback-hell.js
+node 06-callbacks-promises/promises-intro.js
+
+node 07-working-with-promises/create-promise.js
+node 07-working-with-promises/then-catch-finally.js
+
+node 08-async-await/async-await.js
+node 08-async-await/try-catch.js
+node 08-async-await/promise-to-async.js
+```
+
+TypeScript files are compiled first. `npm install` is only needed once.
+
+```bash
+npm install
+npx tsc
+node dist/09-typescript-basics/basic-types.js
+node dist/09-typescript-basics/arrays-objects.js
+node dist/09-typescript-basics/any-void.js
+node dist/10-async-typescript-practice/fetch-users.js
+node dist/10-async-typescript-practice/promise-chain.js
 ```
 
 ## Author
