@@ -19,3 +19,6 @@ console.log(aktif, girisYapildi);
 
 // Yanlış tip ataması derlemede hata verir. Bu satır bu yüzden kapalı:
 // const not: number = "A";
+
+// Dosyayı modül yapar; isimler diğer ders dosyalarıyla karışmaz.
+export {};

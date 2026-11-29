@@ -4,7 +4,7 @@
 const kullanicilar = [
     { ad: "Buse", yas: 25, aktif: true },
     { ad: "Ali", yas: 17, aktif: true },
-    { ad: "Ayşe", yas: 30, aktif: false }
+    { ad: "Meryem", yas: 30, aktif: false }
 ];
 
 const aktifOzet = (liste) => {

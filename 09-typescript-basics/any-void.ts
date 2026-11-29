@@ -18,3 +18,6 @@ yazdir("Tip kontrolü çalıştı");
 // function yanlis(): void {
 //     return 1;
 // }
+
+// Dosyayı modül yapar; isimler diğer ders dosyalarıyla karışmaz.
+export {};

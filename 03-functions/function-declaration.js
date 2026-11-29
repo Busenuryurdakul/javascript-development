@@ -10,7 +10,7 @@ function selamVer(isim) {
 // 2. Aynı fonksiyon farklı argümanlarla tekrar çağrılır
 
 console.log(selamVer("Ali"));
-console.log(selamVer("Ayşe"));
+console.log(selamVer("Meryem"));
 
 // 3. Birden fazla işi tek yerde toplama
 

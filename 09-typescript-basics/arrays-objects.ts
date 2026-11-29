@@ -18,3 +18,6 @@ const kullanici: { ad: string; yas: number; aktif: boolean } = {
 console.log(kullanici.ad);
 console.log(kullanici.yas);
 console.log(kullanici.aktif);
+
+// Dosyayı modül yapar; isimler diğer ders dosyalarıyla karışmaz.
+export {};

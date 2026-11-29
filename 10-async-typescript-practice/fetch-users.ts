@@ -46,3 +46,6 @@ async function kullanicilariYaz(): Promise<void> {
 }
 
 kullanicilariYaz();
+
+// Dosyayı modül yapar; isimler diğer ders dosyalarıyla karışmaz.
+export {};

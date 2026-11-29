@@ -22,3 +22,6 @@ ilkAdim()
     .then((sonuc: string): void => {
         console.log(sonuc);
     });
+
+// Dosyayı modül yapar; isimler diğer ders dosyalarıyla karışmaz.
+export {};

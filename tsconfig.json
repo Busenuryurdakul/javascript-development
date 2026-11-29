@@ -12,6 +12,9 @@
   },
   "include": [
     "09-typescript-basics/**/*.ts",
-    "10-async-typescript-practice/**/*.ts"
+    "10-async-typescript-practice/**/*.ts",
+    "11-interfaces/**/*.ts",
+    "12-custom-types/**/*.ts",
+    "15-typescript-practice/**/*.ts"
   ]
 }

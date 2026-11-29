@@ -29,6 +29,11 @@ A structured learning repository focused on modern JavaScript (ES6+) fundamental
 - [x] Day 8 - async and await
 - [x] Day 9 - TypeScript Basic Types
 - [x] Day 10 - Async TypeScript Practice
+- [x] Day 11 - Interfaces
+- [x] Day 12 - Custom Types and Type Aliases
+- [x] Day 13 - map, filter, and reduce
+- [x] Day 14 - forEach, find, some, and every
+- [x] Day 15 - TypeScript and Array Practice
 
 ## Day 1 - JavaScript Fundamentals
 
@@ -120,6 +125,39 @@ A structured learning repository focused on modern JavaScript (ES6+) fundamental
 - `async/await` with `try...catch`
 - Typed Promise chain that uppercases a string
 
+## Day 11 - Interfaces
+
+- Interface declarations
+- Classes that implement an interface
+- Optional and `readonly` properties
+- Extending interfaces
+
+## Day 12 - Custom Types and Type Aliases
+
+- `type` aliases
+- Union types with `|`
+- Intersection types with `&`
+- Literal types
+
+## Day 13 - map, filter, and reduce
+
+- `map`
+- `filter`
+- `reduce`
+- Chaining the three methods
+
+## Day 14 - forEach, find, some, and every
+
+- `forEach`
+- `find`
+- `some`
+- `every`
+
+## Day 15 - TypeScript and Array Practice
+
+- Filter active users and map them to `TransformedUser`
+- Inventory total with `reduce`, lookup with `find`, stock check with `some` and `every`
+
 ## Project Structure
 
 ```text
@@ -166,6 +204,27 @@ javascript-development/
 ├── 10-async-typescript-practice/
 │   ├── fetch-users.ts
 │   └── promise-chain.ts
+├── 11-interfaces/
+│   ├── define-interface.ts
+│   ├── class-implements.ts
+│   ├── optional-readonly.ts
+│   └── extending-interfaces.ts
+├── 12-custom-types/
+│   ├── type-aliases.ts
+│   ├── union-intersection.ts
+│   └── literal-types.ts
+├── 13-array-map-filter-reduce/
+│   ├── map.js
+│   ├── filter.js
+│   ├── reduce.js
+│   └── chaining.js
+├── 14-array-search-methods/
+│   ├── for-each.js
+│   ├── find.js
+│   └── some-every.js
+├── 15-typescript-practice/
+│   ├── user-transform.ts
+│   └── inventory.ts
 ├── package.json
 ├── tsconfig.json
 └── README.md
@@ -210,6 +269,15 @@ node 07-working-with-promises/then-catch-finally.js
 node 08-async-await/async-await.js
 node 08-async-await/try-catch.js
 node 08-async-await/promise-to-async.js
+
+node 13-array-map-filter-reduce/map.js
+node 13-array-map-filter-reduce/filter.js
+node 13-array-map-filter-reduce/reduce.js
+node 13-array-map-filter-reduce/chaining.js
+
+node 14-array-search-methods/for-each.js
+node 14-array-search-methods/find.js
+node 14-array-search-methods/some-every.js
 ```
 
 TypeScript files are compiled first. `npm install` is only needed once.
@@ -222,6 +290,15 @@ node dist/09-typescript-basics/arrays-objects.js
 node dist/09-typescript-basics/any-void.js
 node dist/10-async-typescript-practice/fetch-users.js
 node dist/10-async-typescript-practice/promise-chain.js
+node dist/11-interfaces/define-interface.js
+node dist/11-interfaces/class-implements.js
+node dist/11-interfaces/optional-readonly.js
+node dist/11-interfaces/extending-interfaces.js
+node dist/12-custom-types/type-aliases.js
+node dist/12-custom-types/union-intersection.js
+node dist/12-custom-types/literal-types.js
+node dist/15-typescript-practice/user-transform.js
+node dist/15-typescript-practice/inventory.js
 ```
 
 ## Author
