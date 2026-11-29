@@ -28,3 +28,45 @@ console.log(pi);
 
 // Aynı kapsamda yeniden tanımlanamaz
 // const pi = 3.15; // SyntaxError
+
+// Kapsam farkı
+// var fonksiyon kapsamındadır, süslü parantez onu durdurmaz
+// let ve const blok kapsamındadır, süslü parantezin dışında görünmez
+
+if (true) {
+    var sehirVar = "Kayseri";
+    let sehirLet = "Ankara";
+    const sehirConst = "İstanbul";
+
+    console.log(sehirLet);
+    console.log(sehirConst);
+}
+
+console.log(sehirVar);
+// console.log(sehirLet); // ReferenceError
+// console.log(sehirConst); // ReferenceError
+
+for (var i = 0; i < 3; i++) {
+    console.log("var döngü:", i);
+}
+
+console.log("Döngü bitti, i hâlâ duruyor:", i);
+
+for (let j = 0; j < 3; j++) {
+    console.log("let döngü:", j);
+}
+
+// console.log(j); // ReferenceError
+
+function kursBilgisi() {
+    var kurs = "JavaScript";
+    let gun = 1;
+
+    console.log(kurs, gun);
+}
+
+kursBilgisi();
+// console.log(kurs); // ReferenceError
+// console.log(gun); // ReferenceError
+
+// Günlük kullanım: önce const, değer değişecekse let. var kullanma.
