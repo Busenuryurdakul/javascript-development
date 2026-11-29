@@ -1,0 +1,83 @@
+:root {
+  color: #1c1917;
+  background: #f6f3ee;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.sayfa {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.ust h1 {
+  margin-bottom: 0.75rem;
+  font-size: 1.8rem;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.sekme,
+button {
+  border: 1px solid #1c1917;
+  background: #fff;
+  border-radius: 999px;
+  padding: 0.4rem 0.8rem;
+  cursor: pointer;
+}
+
+.sekme.secili {
+  background: #1c1917;
+  color: #fff;
+}
+
+main {
+  margin-top: 1.5rem;
+}
+
+.satir,
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.kart {
+  border: 1px solid #d6d3d1;
+  background: #fff;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  min-width: 12rem;
+}
+
+.sonuc {
+  font-weight: 700;
+}
+
+.gorev {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.35rem 0;
+}
+
+input {
+  border: 1px solid #1c1917;
+  border-radius: 0.5rem;
+  padding: 0.4rem 0.6rem;
+  background: #fff;
+}

@@ -34,6 +34,11 @@ A structured learning repository focused on modern JavaScript (ES6+) fundamental
 - [x] Day 13 - map, filter, and reduce
 - [x] Day 14 - forEach, find, some, and every
 - [x] Day 15 - TypeScript and Array Practice
+- [x] Day 16 - React and Functional Components
+- [x] Day 17 - Props
+- [x] Day 18 - useState
+- [x] Day 19 - useEffect
+- [x] Day 20 - React Practice Project
 
 ## Day 1 - JavaScript Fundamentals
 
@@ -158,6 +163,38 @@ A structured learning repository focused on modern JavaScript (ES6+) fundamental
 - Filter active users and map them to `TransformedUser`
 - Inventory total with `reduce`, lookup with `find`, stock check with `some` and `every`
 
+## Day 16 - React and Functional Components
+
+- React renders a description of the UI
+- JSX
+- A functional component
+- `createRoot` mounts the tree
+
+## Day 17 - Props
+
+- Strings, numbers, booleans, objects, and functions as props
+- TypeScript interfaces for props
+- Default values for optional props
+
+## Day 18 - useState
+
+- State compared with props
+- A counter and a separate name state
+- Updater functions that trigger a re-render
+
+## Day 19 - useEffect
+
+- An effect that runs once on mount
+- An effect that runs when `adet` changes
+- A timer cleanup when the child unmounts
+
+## Day 20 - React Practice Project
+
+- Typed to-do list
+- Item rows receive the task and a remove function through props
+- `useState` holds the draft and the list
+- `useEffect` updates the item count
+
 ## Project Structure
 
 ```text
@@ -225,6 +262,14 @@ javascript-development/
 ├── 15-typescript-practice/
 │   ├── user-transform.ts
 │   └── inventory.ts
+├── react-basics/
+│   ├── index.html
+│   └── src/
+│       ├── day16/
+│       ├── day17/
+│       ├── day18/
+│       ├── day19/
+│       └── day20/
 ├── package.json
 ├── tsconfig.json
 └── README.md
@@ -299,6 +344,14 @@ node dist/12-custom-types/union-intersection.js
 node dist/12-custom-types/literal-types.js
 node dist/15-typescript-practice/user-transform.js
 node dist/15-typescript-practice/inventory.js
+```
+
+The React lessons run in the browser.
+
+```bash
+cd react-basics
+npm install
+npm run dev
 ```
 
 ## Author
